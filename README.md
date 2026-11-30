@@ -6,7 +6,7 @@
 
 - 🫆 Security Researcher
 
-- 🔥 OSEP / OSWE / OSWA / OSCP+
+- 🔥 OSCE³ / OSED / OSEP / OSWE / OSWA / OSCP+
 
 - 📰 Blog profile on https://chw41.github.io/
 
